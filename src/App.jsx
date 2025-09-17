@@ -1,7 +1,7 @@
 import React from "react";
 import "./globals.css";
 
-import Inputs from "./controlled_inputs/Inputs";
+import Inputs from "./controlled_inputs/inputs";
 const App = () => {
   return (
     <>
